@@ -1,5 +1,5 @@
 const Product = ({ id, name, price, children }) => (
-  <article className="product-card">
+  <article className="product-card">    
     <div className="product-heading">
       <h3>{name}</h3>
       <span className="product-id">ID: {id}</span>
